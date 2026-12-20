@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# PyTest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Model checkpoints
+*.pt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# MCP
+.mcp.json
+
+# Logs
+*.log
